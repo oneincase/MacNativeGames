@@ -14,8 +14,10 @@ sys.path.insert(0, str(ROOT))
 # main for three weeks unseen (32fd23c9), because nothing ran games/oot/tests.
 GAME_TESTS = ('oot', 'dave', 'jamboree', 'cp77')
 # The core tests are shared out over jobs that run side by side: all 493 files in one job took 20 to 25 minutes, by how fast
-# GitHub's Mac was, and one run was cut off at its limit after the last test had passed (2026-12-15).
-CORE_GROUPS = ('core-1', 'core-2')
+# GitHub's Mac was, and one run was cut off at its limit after the last test had passed (2026-12-15). In two jobs they took 20
+# to 24 minutes again by 2027-01-01, 643 files, and one was cut off at 25. Measured from those logs: four jobs of 8 to 11
+# minutes; three would be 10, 13 and 18.
+CORE_GROUPS = ('core-1', 'core-2', 'core-3', 'core-4')
 GROUPS = (*CORE_GROUPS, 'settings', 'games')
 
 
